@@ -1,0 +1,33 @@
+{
+    "name": "sec/promotionimage",
+    "description": "Add an image to Shopware promotions and display it in cart and checkout line items.",
+    "version": "1.0.4",
+    "type": "shopware-platform-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Stefan Eik Christiansen",
+            "homepage": "https://uxcart.de/"
+        }
+    ],
+    "require": {
+        "shopware/core": "~6.6.0",
+        "shopware/storefront": "~6.6.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "Sec\\PromotionImage\\SecPromotionImage",
+        "label": {
+            "de-DE": "Promotion Image",
+            "en-GB": "Promotion Image"
+        },
+        "description": {
+            "de-DE": "Füge ein Bild zu Shopware-Aktionen hinzu und zeige es im Warenkorb und an der Kasse an.",
+            "en-GB": "Add an image to Shopware promotions and display it in cart and checkout line items."
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Sec\\PromotionImage\\": "src/"
+        }
+    }
+}
